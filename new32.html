@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+            background: url('https://source.unsplash.com/random/1920x1080/?wallpaper,landscape') no-repeat center center/cover;
+        }
+        .navigation {
+            display: flex;
+            justify-content: center; /* Center the navigation items */
+        }
+        li {
+            list-style: none;
+            padding: 34px 23px;
+            cursor: pointer; /* Add a pointer cursor for interactivity */
+            transition: background-color 0.3s; /* Smooth transition for hover effect */
+        }
+        li:hover {
+            background-color: rgba(255, 255, 255, 0.2); /* Slight background change on hover */
+        }
+        section {
+            font-size: 4rem;
+            border: 2px solid red;
+            margin: 3px 23px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px; /* Add padding for better spacing */
+        }
+        section::before {
+            content: "This is a content";
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="item">Home</li>
+                <li class="item">About</li>
+                <li class="item">Services</li>
+                <li class="item">Contact Us</li>
+            </ul>
+        </nav>
+        <section>
+            <h3>Welcome to the world of coding</h3>
+        </section>
+    </header>
+</body>
+</html>

@@ -1,0 +1,175 @@
+*{
+    padding:0;
+    margin:0;
+}
+:root{
+    --navbar-height:5px;
+}
+#navbar{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+#navbar::before {
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: 0; /* Ensure it starts from the top */
+    left: 0; /* Ensure it starts from the left */
+    height: 100%; /* Full height of the #navbar */
+    width: 100%; /* Full width of the #navbar */
+    z-index: -1; /* Ensure it stays behind the navbar content */
+    opacity: 0.4; /* 40% opacity */
+}
+
+#logo{
+    margin: 5px 5px;
+}
+#logo img{
+    height: 100px;
+    width: 100px;
+    margin: 5px 5px;
+
+}
+#navbar {
+    background: url('images/veg2.jpg');
+    background-size: cover;
+   
+}
+#navbar ul{
+    display: flex;
+    
+}
+
+#navbar ul li{
+    list-style: none;
+    font-style: none;
+    font-family: 1.3rem;
+}
+#navbar ul li a{
+    color: aliceblue;
+    display:block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#home{
+    display: flex;
+    flex-direction: column;
+    padding:3px 200px;
+    height: 278px;
+    justify-content:center;
+    align-items:center;
+}
+#home::before{
+    content: "";
+    
+    background-size: 1000px 100px;
+    position: absolute;
+    top: 0; /* Ensure it starts from the top */
+    left: 0; /* Ensure it starts from the left */
+
+    height: 40%; /* Full height of the #navbar */
+    width: 50%; /* Full width of the #navbar */
+    z-index: -1; /* Ensure it stays behind the navbar content */
+    opacity: 0.89; /* 40% opacity */
+    margin: 5px 5px;
+}
+#home h1{
+    color: rgb(53, 6, 6);
+    text-align: center;
+}
+#services {
+    margin: 34px;
+    display: flex;
+}
+#services .box{
+    border: 2px solid brown;
+    padding: 34px;
+    margin: 25px 6px;
+    border-radius: 28px;
+    background: lightgrey;
+    margin-bottom: 25px;
+}
+#services .box img{
+    background-image: center;
+    height: 100px;
+    width: 100px;
+    margin: 5px 5px;
+}
+#services .box p{
+    font-family: 'bree serif', serif;
+}
+#clients-section {
+    position: relative; 
+    overflow: hidden; 
+}
+
+#clients-section::before {
+    content: "";
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    background: url('../vegetable.jpg');
+    background-size: cover; 
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.4;    
+}
+
+#clients{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#clients img{
+    height: 124px;
+}
+#contact{
+    position: relative;
+}
+#contact::before{
+    content:"";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.7;
+    background: url('images/vegetable.jpg')no-repeat center center/cover;
+}
+#contact-box input,
+#contact-box textarea{
+    width:100%;
+    padding: 0.5rem;
+}
+.footer{
+    text-align: center;
+    background: black;
+    color: white;
+    padding: 9px 20px;
+}
+.h-primary{
+    font-size: 3.8rem;
+    padding:12px;
+
+}
+.h-secondary{
+    font-size: 2.8rem;
+    padding:12px;
+
+}
+.btn{
+    padding: 6px 20px;
+    border:2px solid white;
+    background-color: brown;
+    color: white;
+    margin: 17px;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.center{
+    text-align: center;
+}

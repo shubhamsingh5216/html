@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Shery.js</title>
+  <!-- Load Shery.js -->
+  <script src="https://unpkg.com/sheryjs@latest/dist/Shery.js"></script>
+</head>
+<body>
+  <div id="nav-part2">
+    <h4>Works</h4>
+    <h4>About</h4>
+    <h4>Contacts</h4>
+  </div>
+
+  <!-- Custom JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      console.log(Shery); // Check if Shery is loaded
+      if (Shery) {
+        Shery.makeMagnet("#nav-part2 h4", {});
+      }
+    });
+  </script>
+</body>
+</html>

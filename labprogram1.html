@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+    var cities = [];
+    for(i=0;i<5;i++)
+        cities[i] = prompt("Enter the City "+(i+1));
+    console.log("Cities in the list are "+cities);
+    console.log("Number of Cities "+cities.length);
+    
+    var newcity = prompt("Enter the new city name");
+    cities.push(newcity);
+    console.log("Cities in the list are "+cities);
+    console.log("Number of Cities "+cities.length);
+    
+    console.log("Deleting the first element: "+cities[0]);
+    cities.shift();
+    console.log("Cities in the list are "+cities);
+    console.log("Number of Cities "+cities.length);
+    
+    var searchCity = prompt("Enter a city to find its index: ");
+    var cityIndex = cities.indexOf(searchCity);
+    console.log("Index of", searchCity + ":", cityIndex !== -1 ? cityIndex : "City notfound");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <script>
+        var str = prompt("Enter String");
+        document.write("Entered String is :"+str);
+        document.write("<br/>");
+        document.write("Length of String is: "+str.length);
+        document.write("<br/>");
+        var str1 = str.substring(0,10);
+        document.write("Extracted String is :"+str1);
+        document.write("<br/>");
+        var str2 = str.replace("javascript","typescript"); 
+        document.write("Updated String is :"+str2);
+        console.log("Updated String is :"+str2);
+        document.write("<br/>");
+        function isPalindrome(str3)
+        {
+            for (let i = 0; i < str3.length / 2; i++)
+            {
+                if (str3.charAt(i) != str3.charAt(str3.length - 1 - i))
+                {
+                    return false;
+                }
+            }
+            return true;
+        }
+        var str3 = prompt("Enter string");
+        var flag = isPalindrome(str3);
+        document.write(flag);
+        if(flag)
+            document.write("Palindrome");
+        else    
+            document.write("Not Palindrome");
+</script>
+
+
+</body>
+</html>

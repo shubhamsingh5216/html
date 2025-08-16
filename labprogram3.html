@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+for(i=0;i<3;i++) 
+{
+
+student= new Object();
+student.name="abc";
+student.grade=6;
+student.subjects=["Science","Maths"];
+student.displayInfo = function(){
+    console.log("Name: ",this.name);
+    console.log("Grade: ",this.grade);
+    console.log("Subjects: ",this.subjects);
+    console.log("Passed: ",this.passed);
+}
+student.displayInfo();
+if(student.grade>4)
+    student.passed=true;
+else
+    student.passed=false;
+student.displayInfo();
+}
+</script>
+
+</body>
+</html>
